@@ -1,1 +1,1 @@
-Welcome to the vagrant-parallels-m1 [wikiw](wiki bläbß)!
+Welcome to the vagrant-parallels-m1 [wikiw](wiki-bläbß)!
